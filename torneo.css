@@ -1,0 +1,129 @@
+
+   body {
+  background: linear-gradient(  #020024,  #3636af, #3d3dc8, #000000, #090979
+  );
+}
+
+header{
+    padding: 18px;
+    margin: 12px 28px;
+    font-family: 'Courier New';
+    background-color: #0a523e;
+    display: flex; 
+    gap: 10px;             
+    justify-content: center;   
+ align-items: center;
+}
+ h1{color: rgb(234, 23, 23);
+}
+.fa-solid{ font-size: 45px;
+    color: rgb(10, 4, 4)
+
+}
+.u{
+    font-family:  serif; 
+        font-size: 16px; 
+        color: rgb(243, 243, 236);
+        text-align: justify; 
+        margin-top: 20px;
+        margin-bottom: 20px;
+        padding: 0 60px;
+         animation-name: colores;
+animation-iteration-count: infinite;
+animation-duration: 8s;
+}
+.o{
+    font-family:  serif; 
+        font-size: 16px; 
+        color: rgb(24, 24, 22);
+        text-align: justify; 
+        margin-top: 20px;
+        margin-bottom: 20px;
+
+}
+.T{
+    display: flex;
+    flex-flow: row wrap;
+    gap:20px;
+justify-content: center;
+align-items: center;
+}
+.card {
+    width: 300px;
+    background: #FFD84D;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #1a1a1a;
+    font-family: Arial, sans-serif;
+    display: block;
+   text-align: center;
+   align-items: center;
+   gap: 70px;
+   margin: 0 30px
+  
+ 
+   
+}
+
+.card img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+    object-fit: contain;
+   
+    
+}
+
+.card h3 {
+    margin: 15px 15px 10px;
+}
+
+.card p {
+    margin: 0 15px 20px;
+    font-size: 14px;
+    color: #444;
+}
+.card:hover {
+border: solid 5px #ebee1a;
+ background-color: cyan;
+    transform: rotate(360deg);
+    transition: all 0.6s ease;
+}
+.fa-solid{
+    font-size: 50px;
+    padding: 15px;
+    color: red;
+    justify-content: center;
+}
+
+h2{ color: #FFD84D;}
+.fa-solid:hover{
+     background-color: #0a0b0a;
+     color: #1abcee;
+    transform: scale(1.1) rotate(360deg);
+    transition: all 0.6s ease;}
+
+    @keyframes colores {
+ 0%{ color: #FFD700;}
+25%{ color:#FF00FF;}
+ 50%{ color: #00f7ff;}
+75%{ color: #39e218}
+
+100%{ color: rgb(255, 255, 255);}
+    }
+    .contenedor{
+  align-items: center;
+   display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: blue;
+    padding: 15px;
+    }
+    .bi{
+    color: #22a90b;
+    font-size: 25px;
+    }

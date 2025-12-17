@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    height: 100vh;
+    animation: cambiarFondo 14s infinite; 
+}
+header{
+    padding: 18px;
+    margin: 12px 28px;
+    font-family: 'Courier New';
+    background-color: #d8d629;
+    display: flex; 
+    gap: 10px;             
+    justify-content: center;   
+ align-items: center;
+}
+.q{
+    font-family:"Haettenschweile"; 
+        font-size: 16px; 
+        color: rgb(10, 10, 3);
+        text-align: justify; 
+        margin-top: 20px;
+        margin-bottom: 20px;
+        padding: 0 45px;
+        font-size: 21px;
+}
+.f {font-family: Arial, sans-serif;
+    padding: 60px 60px;
+      display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-between;
+
+}
+.card {
+    display: flex; 
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    padding: 20px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.card img {
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.content h2 {
+    margin: 0;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.content p {
+    margin: 0;
+    color: #555;
+    line-height: 1.4;
+}
+.card:hover {
+border: solid 5px #FFD700;
+ background-color: rgb(221, 255, 0);
+    transform: scale(1.0);
+    transition: all 0.6s ease;
+}
+@keyframes cambiarFondo {
+    0%   { background-color: #FFD700; } 
+    8%   { background-color: #FF4500; } 
+    16%  { background-color: #1E90FF; } 
+    24%  { background-color: #32CD32; }  
+    32%  { background-color: #FF69B4; }
+    40%  { background-color: #8A2BE2; }  
+    48%  { background-color: #00CED1; }
+    56%  { background-color: #FF8C00; } 
+    64%  { background-color: #DC143C; } 
+    72%  { background-color: #00FF7F; } 
+    80%  { background-color: #1E90FF; }  
+    88%  { background-color: #FFD700; } 
+    100% { background-color: #FFD700; } 
+}
+  .contenedor{
+  align-items: center;
+   display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: rgb(226, 92, 15);
+    padding: 15px;
+    }
+    .fa-solid{
+    color: grey;
+    font-size: 35px;
+    }
+    .fa-solid:hover{
+     background-color: #99d599;
+     color: #1abcee;
+    transform: scale(1.1) rotate(360deg);
+    transition: all 0.6s ease;}
+    
